@@ -2,6 +2,14 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>Texgear 0.3.4</title>
+      <pubDate>Tue, 15 Dec 2026 06:52:36 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.3.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/max1874/texgear/releases/download/v0.3.4/Texgear-0.3.4.zip" length="4344175" type="application/octet-stream" sparkle:edSignature="V4X5j8xtUWIeWlUKpil1OzNc+skwcP6logxWYoVZit416H+EUIp0VPuOTxLvT/lgaJofNkXrAVrIfEp74Y7UCw==" />
+    </item>
+    <item>
       <title>Texgear 0.3.3</title>
       <pubDate>Sun, 08 Nov 2026 13:30:47 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
